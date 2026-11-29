@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T00:36:40.354Z",
+  "generatedAt": "2026-11-29T08:45:43.484Z",
   "refreshIntervalHours": 3,
   "source": "Northstar AI scheduled live 253-stock screen",
   "fundamentalFreshnessPolicy": {
@@ -147,11 +147,11 @@
     {
       "ticker": "V",
       "name": "Visa Inc.",
-      "score": 86.2,
+      "score": 86.8,
       "financialPeriod": "2026-09-30",
       "fundamentalAgeDays": 60,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-01 to 2026-11-25",
+      "historyPeriod": "2025-12-01 to 2026-11-27",
       "components": [
         {
           "name": "Revenue growth",
@@ -167,7 +167,7 @@
         },
         {
           "name": "1-year price return",
-          "display": "+28.4%"
+          "display": "+30.0%"
         },
         {
           "name": "Maximum drawdown",
@@ -178,13 +178,46 @@
       "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified. Latest provider price: $429.56 (Finnhub; 11/27/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Co. Ltd.",
+      "score": 84.9,
+      "financialPeriod": "2024-12-31",
+      "fundamentalAgeDays": 698,
+      "fundamentalFreshness": "STALE_OR_UNVERIFIED",
+      "historyPeriod": "2025-12-01 to 2026-11-27",
+      "components": [
+        {
+          "name": "Revenue growth",
+          "display": "33.9%"
+        },
+        {
+          "name": "Net profit margin",
+          "display": "40.0%"
+        },
+        {
+          "name": "Approx. FCF margin",
+          "display": "30.1%"
+        },
+        {
+          "name": "1-year price return",
+          "display": "+22.8%"
+        },
+        {
+          "name": "Maximum drawdown",
+          "display": "-34.4%"
+        }
+      ],
+      "entryReady": false,
+      "entryStatus": "BLOCKED: annual fundamentals are stale or unverified; refresh and reconcile the latest reported period before any entry decision."
+    },
+    {
       "ticker": "JNJ",
       "name": "Johnson & Johnson",
       "score": 84.6,
       "financialPeriod": "2025-12-28",
       "fundamentalAgeDays": 336,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-01 to 2026-11-27",
+      "historyPeriod": "2025-12-01 to 2026-11-25",
       "components": [
         {
           "name": "Revenue growth",
@@ -200,7 +233,7 @@
         },
         {
           "name": "1-year price return",
-          "display": "+34.2%"
+          "display": "+33.4%"
         },
         {
           "name": "Maximum drawdown",
@@ -208,7 +241,7 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $275.51 (Finnhub; 11/27/2026, 9:00:00 PM). Model entry watch zone: $93.31–$99.54; base-case reference: $124.42; risk reference: $84.39. Estimated reward/risk from entry midpoint: 2.33:1; illustrative model gap: 2.21×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $275.51 (Finnhub; 11/27/2026, 9:00:00 PM). Model entry watch zone: $93.31–$99.54; base-case reference: $124.42; risk reference: $83.45. Estimated reward/risk from entry midpoint: 2.16:1; illustrative model gap: 2.21×. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "VRTX",
@@ -308,45 +341,12 @@
       ],
       "entryReady": false,
       "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified. Latest provider price: $666.96 (Finnhub; 11/27/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
-    },
-    {
-      "ticker": "ACGL",
-      "name": "Arch Capital Group Ltd.",
-      "score": 83.5,
-      "financialPeriod": "2025-12-31",
-      "fundamentalAgeDays": 333,
-      "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-01 to 2026-11-25",
-      "components": [
-        {
-          "name": "Revenue growth",
-          "display": "14.3%"
-        },
-        {
-          "name": "Net profit margin",
-          "display": "22.1%"
-        },
-        {
-          "name": "Approx. FCF margin",
-          "display": "30.7%"
-        },
-        {
-          "name": "1-year price return",
-          "display": "+18.4%"
-        },
-        {
-          "name": "Maximum drawdown",
-          "display": "-14.1%"
-        }
-      ],
-      "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — market/model ratio outside 0.40×–2.50× review band; price outside model watch zone; upcoming earnings date not verified. Latest provider price: $110.33 (Finnhub; 11/27/2026, 6:00:29 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     }
   ],
   "note": "Research-priority ranking only; not a validated BUY signal. Verify live data in full analysis.",
-  "completedAt": "2026-11-29T00:36:40.354Z",
-  "workflowRunId": "46206658554",
-  "sourceCommit": "b3846e3e0d5f78ab388d68e018616d3f774e57bc",
-  "scanDurationSeconds": 368,
+  "completedAt": "2026-11-29T08:45:43.484Z",
+  "workflowRunId": "46243649758",
+  "sourceCommit": "a622ae3374150829cfe457605bd6f850e2939fda",
+  "scanDurationSeconds": 333,
   "enrichedCount": 10
 }
