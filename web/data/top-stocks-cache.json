@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T00:06:12.292Z",
+  "generatedAt": "2026-11-30T08:05:17.373Z",
   "refreshIntervalHours": 3,
   "source": "Northstar AI scheduled live 253-stock screen",
   "fundamentalFreshnessPolicy": {
@@ -15,11 +15,11 @@
     {
       "ticker": "ANET",
       "name": "Arista Networks, Inc.",
-      "score": 90,
+      "score": 90.8,
       "financialPeriod": "2025-12-31",
       "fundamentalAgeDays": 334,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-01 to 2026-11-25",
+      "historyPeriod": "2025-12-01 to 2026-11-27",
       "components": [
         {
           "name": "Revenue growth",
@@ -35,7 +35,7 @@
         },
         {
           "name": "1-year price return",
-          "display": "+28.0%"
+          "display": "+36.4%"
         },
         {
           "name": "Maximum drawdown",
@@ -109,7 +109,7 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — no recent timestamped intraday quote; upcoming earnings date not verified; potential material-risk headline needs review. Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — no recent timestamped intraday quote; upcoming earnings date not verified. Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "KEY",
@@ -184,7 +184,7 @@
       "financialPeriod": "2025-12-28",
       "fundamentalAgeDays": 337,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-01 to 2026-11-27",
+      "historyPeriod": "2025-12-01 to 2026-11-25",
       "components": [
         {
           "name": "Revenue growth",
@@ -200,7 +200,7 @@
         },
         {
           "name": "1-year price return",
-          "display": "+34.2%"
+          "display": "+33.4%"
         },
         {
           "name": "Maximum drawdown",
@@ -344,9 +344,9 @@
     }
   ],
   "note": "Research-priority ranking only; not a validated BUY signal. Verify live data in full analysis.",
-  "completedAt": "2026-11-30T00:06:12.292Z",
-  "workflowRunId": "46326295206",
-  "sourceCommit": "b9b2a9e6ac795c0ffe3487358a81b31bad0f7ecf",
-  "scanDurationSeconds": 337,
+  "completedAt": "2026-11-30T08:05:17.373Z",
+  "workflowRunId": "46377928486",
+  "sourceCommit": "c3e3b4c31b16dd71e09da1353fb8355b88656d16",
+  "scanDurationSeconds": 330,
   "enrichedCount": 10
 }
