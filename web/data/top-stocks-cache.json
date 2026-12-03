@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T08:54:16.162Z",
+  "generatedAt": "2026-12-03T11:25:46.689Z",
   "refreshIntervalHours": 3,
   "source": "Northstar AI scheduled live 253-stock screen",
   "fundamentalFreshnessPolicy": {
@@ -17,9 +17,9 @@
       "name": "Arista Networks, Inc.",
       "score": 90.8,
       "financialPeriod": "2025-12-31",
-      "fundamentalAgeDays": 336,
+      "fundamentalAgeDays": 337,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-02 to 2026-12-01",
+      "historyPeriod": "2025-12-03 to 2026-12-02",
       "components": [
         {
           "name": "Revenue growth",
@@ -35,7 +35,7 @@
         },
         {
           "name": "1-year price return",
-          "display": "+53.8%"
+          "display": "+55.6%"
         },
         {
           "name": "Maximum drawdown",
@@ -43,16 +43,16 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — market/model ratio outside 0.40×–2.50× review band; price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $195.71 (Finnhub; 12/1/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — market/model ratio outside 0.40×–2.50× review band; price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $198.88 (Finnhub; 12/2/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "ADI",
       "name": "Analog Devices Inc.",
-      "score": 90.1,
+      "score": 88.7,
       "financialPeriod": "2026-10-31",
-      "fundamentalAgeDays": 32,
+      "fundamentalAgeDays": 33,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-02 to 2026-12-01",
+      "historyPeriod": "2025-12-03 to 2026-12-02",
       "components": [
         {
           "name": "Revenue growth",
@@ -68,7 +68,7 @@
         },
         {
           "name": "1-year price return",
-          "display": "+35.3%"
+          "display": "+26.4%"
         },
         {
           "name": "Maximum drawdown",
@@ -76,82 +76,16 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $369.19 (Finnhub; 12/1/2026, 9:00:00 PM). Model entry watch zone: $193.11–$205.99; base-case reference: $257.48; risk reference: $148.68. Estimated reward/risk from entry midpoint: 1.14:1; illustrative model gap: 1.43×. Historical validation remains incomplete; no profit probability is claimed."
-    },
-    {
-      "ticker": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Co. Ltd.",
-      "score": 87.6,
-      "financialPeriod": "2024-12-31",
-      "fundamentalAgeDays": 701,
-      "fundamentalFreshness": "STALE_OR_UNVERIFIED",
-      "historyPeriod": "2025-12-02 to 2026-12-01",
-      "components": [
-        {
-          "name": "Revenue growth",
-          "display": "33.9%"
-        },
-        {
-          "name": "Net profit margin",
-          "display": "40.0%"
-        },
-        {
-          "name": "Approx. FCF margin",
-          "display": "30.1%"
-        },
-        {
-          "name": "1-year price return",
-          "display": "+29.5%"
-        },
-        {
-          "name": "Maximum drawdown",
-          "display": "-34.4%"
-        }
-      ],
-      "entryReady": false,
-      "entryStatus": "BLOCKED: annual fundamentals are stale or unverified; refresh and reconcile the latest reported period before any entry decision."
-    },
-    {
-      "ticker": "KEY",
-      "name": "Keycorp /New/",
-      "score": 87.2,
-      "financialPeriod": "2025-12-31",
-      "fundamentalAgeDays": 336,
-      "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-02 to 2026-12-01",
-      "components": [
-        {
-          "name": "Revenue growth",
-          "display": "62.7%"
-        },
-        {
-          "name": "Net profit margin",
-          "display": "24.3%"
-        },
-        {
-          "name": "Approx. FCF margin",
-          "display": "28.0%"
-        },
-        {
-          "name": "1-year price return",
-          "display": "+9.0%"
-        },
-        {
-          "name": "Maximum drawdown",
-          "display": "-18.9%"
-        }
-      ],
-      "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $19.93 (Finnhub; 12/1/2026, 9:00:00 PM). Model entry watch zone: $34.01–$36.28; base-case reference: $45.35; risk reference: $34.19. Estimated reward/risk from entry midpoint: 10.64:1; illustrative model gap: 0.44×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $351.77 (Finnhub; 12/2/2026, 9:00:00 PM). Model entry watch zone: $193.11–$205.99; base-case reference: $257.48; risk reference: $149.10. Estimated reward/risk from entry midpoint: 1.15:1; illustrative model gap: 1.37×. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "V",
       "name": "Visa Inc.",
-      "score": 86.4,
+      "score": 86.8,
       "financialPeriod": "2026-09-30",
-      "fundamentalAgeDays": 63,
+      "fundamentalAgeDays": 64,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-02 to 2026-12-01",
+      "historyPeriod": "2025-12-03 to 2026-12-02",
       "components": [
         {
           "name": "Revenue growth",
@@ -167,7 +101,7 @@
         },
         {
           "name": "1-year price return",
-          "display": "+28.9%"
+          "display": "+31.4%"
         },
         {
           "name": "Maximum drawdown",
@@ -175,16 +109,16 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $424.97 (Finnhub; 12/1/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $433.11 (Finnhub; 12/2/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "score": 85.8,
+      "score": 86.5,
       "financialPeriod": "2026-09-26",
-      "fundamentalAgeDays": 67,
+      "fundamentalAgeDays": 68,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-02 to 2026-12-01",
+      "historyPeriod": "2025-12-03 to 2026-12-02",
       "components": [
         {
           "name": "Revenue growth",
@@ -200,24 +134,90 @@
         },
         {
           "name": "1-year price return",
-          "display": "+22.7%"
+          "display": "+23.5%"
         },
         {
           "name": "Maximum drawdown",
-          "display": "-13.8%"
+          "display": "-13.2%"
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $351.19 (Finnhub; 12/1/2026, 9:00:00 PM). Model entry watch zone: $157.93–$168.46; base-case reference: $210.57; risk reference: $148.29. Estimated reward/risk from entry midpoint: 3.18:1; illustrative model gap: 1.67×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $350.95 (Finnhub; 12/2/2026, 9:00:00 PM). Model entry watch zone: $157.93–$168.46; base-case reference: $210.57; risk reference: $148.94. Estimated reward/risk from entry midpoint: 3.32:1; illustrative model gap: 1.67×. Historical validation remains incomplete; no profit probability is claimed."
+    },
+    {
+      "ticker": "KEY",
+      "name": "Keycorp /New/",
+      "score": 86.1,
+      "financialPeriod": "2025-12-31",
+      "fundamentalAgeDays": 337,
+      "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
+      "historyPeriod": "2025-12-03 to 2026-12-02",
+      "components": [
+        {
+          "name": "Revenue growth",
+          "display": "62.7%"
+        },
+        {
+          "name": "Net profit margin",
+          "display": "24.3%"
+        },
+        {
+          "name": "Approx. FCF margin",
+          "display": "28.0%"
+        },
+        {
+          "name": "1-year price return",
+          "display": "+6.5%"
+        },
+        {
+          "name": "Maximum drawdown",
+          "display": "-18.9%"
+        }
+      ],
+      "entryReady": false,
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $19.96 (Finnhub; 12/2/2026, 9:00:00 PM). Model entry watch zone: $34.01–$36.28; base-case reference: $45.35; risk reference: $34.18. Estimated reward/risk from entry midpoint: 10.54:1; illustrative model gap: 0.44×. Historical validation remains incomplete; no profit probability is claimed."
+    },
+    {
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Co. Ltd.",
+      "score": 86,
+      "financialPeriod": "2024-12-31",
+      "fundamentalAgeDays": 702,
+      "fundamentalFreshness": "STALE_OR_UNVERIFIED",
+      "historyPeriod": "2025-12-03 to 2026-12-02",
+      "components": [
+        {
+          "name": "Revenue growth",
+          "display": "33.9%"
+        },
+        {
+          "name": "Net profit margin",
+          "display": "40.0%"
+        },
+        {
+          "name": "Approx. FCF margin",
+          "display": "30.1%"
+        },
+        {
+          "name": "1-year price return",
+          "display": "+25.4%"
+        },
+        {
+          "name": "Maximum drawdown",
+          "display": "-34.4%"
+        }
+      ],
+      "entryReady": false,
+      "entryStatus": "BLOCKED: annual fundamentals are stale or unverified; refresh and reconcile the latest reported period before any entry decision."
     },
     {
       "ticker": "JNJ",
       "name": "Johnson & Johnson",
-      "score": 84.3,
+      "score": 84.6,
       "financialPeriod": "2025-12-28",
-      "fundamentalAgeDays": 339,
+      "fundamentalAgeDays": 340,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-02 to 2026-12-01",
+      "historyPeriod": "2025-12-03 to 2026-12-02",
       "components": [
         {
           "name": "Revenue growth",
@@ -233,7 +233,7 @@
         },
         {
           "name": "1-year price return",
-          "display": "+29.4%"
+          "display": "+30.3%"
         },
         {
           "name": "Maximum drawdown",
@@ -241,16 +241,16 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $265.81 (Finnhub; 12/1/2026, 9:00:00 PM). Model entry watch zone: $93.31–$99.54; base-case reference: $124.42; risk reference: $84.01. Estimated reward/risk from entry midpoint: 2.25:1; illustrative model gap: 2.14×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $267.53 (Finnhub; 12/2/2026, 9:00:00 PM). Model entry watch zone: $93.31–$99.54; base-case reference: $124.42; risk reference: $83.91. Estimated reward/risk from entry midpoint: 2.24:1; illustrative model gap: 2.15×. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "AMGN",
       "name": "Amgen Inc.",
       "score": 84.2,
       "financialPeriod": "2025-12-31",
-      "fundamentalAgeDays": 336,
+      "fundamentalAgeDays": 337,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-02 to 2026-12-01",
+      "historyPeriod": "2025-12-03 to 2026-12-02",
       "components": [
         {
           "name": "Revenue growth",
@@ -266,7 +266,7 @@
         },
         {
           "name": "1-year price return",
-          "display": "+37.9%"
+          "display": "+39.7%"
         },
         {
           "name": "Maximum drawdown",
@@ -274,49 +274,16 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $466.63 (Finnhub; 12/1/2026, 9:00:00 PM). Model entry watch zone: $207.70–$221.54; base-case reference: $276.93; risk reference: $190.60. Estimated reward/risk from entry midpoint: 2.59:1; illustrative model gap: 1.69×. Historical validation remains incomplete; no profit probability is claimed."
-    },
-    {
-      "ticker": "BLK",
-      "name": "BlackRock, Inc.",
-      "score": 84,
-      "financialPeriod": "2025-12-31",
-      "fundamentalAgeDays": 336,
-      "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-02 to 2026-12-01",
-      "components": [
-        {
-          "name": "Revenue growth",
-          "display": "89.3%"
-        },
-        {
-          "name": "Net profit margin",
-          "display": "22.9%"
-        },
-        {
-          "name": "Approx. FCF margin",
-          "display": "14.7%"
-        },
-        {
-          "name": "1-year price return",
-          "display": "+12.3%"
-        },
-        {
-          "name": "Maximum drawdown",
-          "display": "-20.7%"
-        }
-      ],
-      "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $1,166.45 (Finnhub; 12/1/2026, 9:00:00 PM). Model entry watch zone: $350.72–$374.10; base-case reference: $467.63; risk reference: $299.33. Estimated reward/risk from entry midpoint: 1.67:1; illustrative model gap: 2.49×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $482.40 (Finnhub; 12/2/2026, 9:00:00 PM). Model entry watch zone: $207.70–$221.54; base-case reference: $276.93; risk reference: $189.17. Estimated reward/risk from entry midpoint: 2.45:1; illustrative model gap: 1.74×. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "MA",
       "name": "Mastercard Inc",
-      "score": 83.6,
+      "score": 83.7,
       "financialPeriod": "2025-12-31",
-      "fundamentalAgeDays": 336,
+      "fundamentalAgeDays": 337,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-02 to 2026-12-01",
+      "historyPeriod": "2025-12-03 to 2026-12-02",
       "components": [
         {
           "name": "Revenue growth",
@@ -332,7 +299,7 @@
         },
         {
           "name": "1-year price return",
-          "display": "+21.2%"
+          "display": "+21.4%"
         },
         {
           "name": "Maximum drawdown",
@@ -340,13 +307,46 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $661.42 (Finnhub; 12/1/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $672.19 (Finnhub; 12/2/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+    },
+    {
+      "ticker": "DXCM",
+      "name": "Dexcom Inc.",
+      "score": 83.5,
+      "financialPeriod": "2025-12-31",
+      "fundamentalAgeDays": 337,
+      "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
+      "historyPeriod": "2025-12-03 to 2026-12-02",
+      "components": [
+        {
+          "name": "Revenue growth",
+          "display": "15.6%"
+        },
+        {
+          "name": "Net profit margin",
+          "display": "17.9%"
+        },
+        {
+          "name": "Approx. FCF margin",
+          "display": "23.1%"
+        },
+        {
+          "name": "1-year price return",
+          "display": "+31.2%"
+        },
+        {
+          "name": "Maximum drawdown",
+          "display": "-22.6%"
+        }
+      ],
+      "entryReady": false,
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $85.09 (Finnhub; 12/2/2026, 9:00:00 PM). Model entry watch zone: $49.37–$52.67; base-case reference: $65.83; risk reference: $45.37. Estimated reward/risk from entry midpoint: 2.62:1; illustrative model gap: 1.29×. Historical validation remains incomplete; no profit probability is claimed."
     }
   ],
   "note": "Research-priority ranking only; not a validated BUY signal. Verify live data in full analysis.",
-  "completedAt": "2026-12-02T08:54:16.162Z",
-  "workflowRunId": "46845165651",
-  "sourceCommit": "90893ebca5b419beb38eb010a756bd17772ae90a",
-  "scanDurationSeconds": 161,
+  "completedAt": "2026-12-03T11:25:46.689Z",
+  "workflowRunId": "47095312916",
+  "sourceCommit": "8a09f274f448ae290bb5d4556618caccd011489a",
+  "scanDurationSeconds": 158,
   "enrichedCount": 10
 }
