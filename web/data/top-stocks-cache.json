@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:57:34.952Z",
+  "generatedAt": "2026-12-04T23:52:38.175Z",
   "refreshIntervalHours": 3,
   "source": "Northstar AI scheduled live 253-stock screen",
   "fundamentalFreshnessPolicy": {
@@ -43,7 +43,7 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — market/model ratio outside 0.40×–2.50× review band; price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $195.18 (Finnhub; 12/4/2026, 4:56:58 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — market/model ratio outside 0.40×–2.50× review band; price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $196.05 (Finnhub; 12/4/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "ADI",
@@ -76,7 +76,7 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $358.52 (Finnhub; 12/4/2026, 4:56:56 PM). Model entry watch zone: $193.11–$205.99; base-case reference: $257.48; risk reference: $148.64. Estimated reward/risk from entry midpoint: 1.14:1; illustrative model gap: 1.39×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $350.09 (Finnhub; 12/4/2026, 9:00:00 PM). Model entry watch zone: $193.11–$205.99; base-case reference: $257.48; risk reference: $148.64. Estimated reward/risk from entry midpoint: 1.14:1; illustrative model gap: 1.36×. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "TSM",
@@ -142,7 +142,7 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $431.14 (Finnhub; 12/4/2026, 4:57:01 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $430.97 (Finnhub; 12/4/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "AAPL",
@@ -175,7 +175,7 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $348.02 (Finnhub; 12/4/2026, 4:57:01 PM). Model entry watch zone: $157.93–$168.46; base-case reference: $210.57; risk reference: $148.62. Estimated reward/risk from entry midpoint: 3.25:1; illustrative model gap: 1.65×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $345.87 (Finnhub; 12/4/2026, 9:00:00 PM). Model entry watch zone: $157.93–$168.46; base-case reference: $210.57; risk reference: $148.62. Estimated reward/risk from entry midpoint: 3.25:1; illustrative model gap: 1.64×. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "JNJ",
@@ -208,7 +208,7 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $267.95 (Finnhub; 12/4/2026, 4:56:59 PM). Model entry watch zone: $93.31–$99.54; base-case reference: $124.42; risk reference: $84.02. Estimated reward/risk from entry midpoint: 2.26:1; illustrative model gap: 2.15×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $268.29 (Finnhub; 12/4/2026, 9:00:00 PM). Model entry watch zone: $93.31–$99.54; base-case reference: $124.42; risk reference: $84.02. Estimated reward/risk from entry midpoint: 2.26:1; illustrative model gap: 2.16×. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "MA",
@@ -241,7 +241,7 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $669.37 (Finnhub; 12/4/2026, 4:56:58 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $668.06 (Finnhub; 12/4/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "KEY",
@@ -274,7 +274,7 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $19.33 (Finnhub; 12/4/2026, 4:57:01 PM). Model entry watch zone: $34.01–$36.28; base-case reference: $45.35; risk reference: $34.13. Estimated reward/risk from entry midpoint: 10.03:1; illustrative model gap: 0.43×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $19.22 (Finnhub; 12/4/2026, 9:00:00 PM). Model entry watch zone: $34.01–$36.28; base-case reference: $45.35; risk reference: $34.13. Estimated reward/risk from entry midpoint: 10.03:1; illustrative model gap: 0.42×. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "AMGN",
@@ -307,7 +307,7 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $487.01 (Finnhub; 12/4/2026, 4:56:30 PM). Model entry watch zone: $207.70–$221.54; base-case reference: $276.93; risk reference: $188.76. Estimated reward/risk from entry midpoint: 2.41:1; illustrative model gap: 1.76×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $485.35 (Finnhub; 12/4/2026, 9:00:00 PM). Model entry watch zone: $207.70–$221.54; base-case reference: $276.93; risk reference: $188.76. Estimated reward/risk from entry midpoint: 2.41:1; illustrative model gap: 1.75×. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "EW",
@@ -340,13 +340,13 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $108.44 (Finnhub; 12/4/2026, 4:57:00 PM). Model entry watch zone: $39.69–$42.34; base-case reference: $52.92; risk reference: $36.00. Estimated reward/risk from entry midpoint: 2.38:1; illustrative model gap: 2.05×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $107.67 (Finnhub; 12/4/2026, 9:00:00 PM). Model entry watch zone: $39.69–$42.34; base-case reference: $52.92; risk reference: $36.00. Estimated reward/risk from entry midpoint: 2.38:1; illustrative model gap: 2.03×. Historical validation remains incomplete; no profit probability is claimed."
     }
   ],
   "note": "Research-priority ranking only; not a validated BUY signal. Verify live data in full analysis.",
-  "completedAt": "2026-12-04T16:57:34.952Z",
-  "workflowRunId": "47381101648",
-  "sourceCommit": "c89b2f2fcbff57268ce8e44231b58c3f9447e322",
-  "scanDurationSeconds": 169,
+  "completedAt": "2026-12-04T23:52:38.175Z",
+  "workflowRunId": "47449821756",
+  "sourceCommit": "524542dfb8d4ddfe74bad7c09f0e6b60143696b5",
+  "scanDurationSeconds": 136,
   "enrichedCount": 10
 }
