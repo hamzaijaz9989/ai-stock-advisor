@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T23:19:20.588Z",
+  "generatedAt": "2026-12-07T07:59:00.884Z",
   "refreshIntervalHours": 3,
   "source": "Northstar AI scheduled live 253-stock screen",
   "fundamentalFreshnessPolicy": {
@@ -17,7 +17,7 @@
       "name": "Arista Networks, Inc.",
       "score": 90.8,
       "financialPeriod": "2025-12-31",
-      "fundamentalAgeDays": 340,
+      "fundamentalAgeDays": 341,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
       "historyPeriod": "2025-12-08 to 2026-12-04",
       "components": [
@@ -50,7 +50,7 @@
       "name": "Analog Devices Inc.",
       "score": 88.3,
       "financialPeriod": "2026-10-31",
-      "fundamentalAgeDays": 36,
+      "fundamentalAgeDays": 37,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
       "historyPeriod": "2025-12-08 to 2026-12-04",
       "components": [
@@ -83,7 +83,7 @@
       "name": "Apple Inc.",
       "score": 87.1,
       "financialPeriod": "2026-09-26",
-      "fundamentalAgeDays": 71,
+      "fundamentalAgeDays": 72,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
       "historyPeriod": "2025-12-08 to 2026-12-04",
       "components": [
@@ -116,7 +116,7 @@
       "name": "Visa Inc.",
       "score": 86.8,
       "financialPeriod": "2026-09-30",
-      "fundamentalAgeDays": 67,
+      "fundamentalAgeDays": 68,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
       "historyPeriod": "2025-12-08 to 2026-12-04",
       "components": [
@@ -149,7 +149,7 @@
       "name": "Mastercard Inc",
       "score": 84.6,
       "financialPeriod": "2025-12-31",
-      "fundamentalAgeDays": 340,
+      "fundamentalAgeDays": 341,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
       "historyPeriod": "2025-12-08 to 2026-12-04",
       "components": [
@@ -182,7 +182,7 @@
       "name": "Edwards Lifesciences Corp",
       "score": 84.6,
       "financialPeriod": "2025-12-31",
-      "fundamentalAgeDays": 340,
+      "fundamentalAgeDays": 341,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
       "historyPeriod": "2025-12-08 to 2026-12-04",
       "components": [
@@ -215,7 +215,7 @@
       "name": "Johnson & Johnson",
       "score": 84.6,
       "financialPeriod": "2025-12-28",
-      "fundamentalAgeDays": 343,
+      "fundamentalAgeDays": 344,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
       "historyPeriod": "2025-12-08 to 2026-12-04",
       "components": [
@@ -248,7 +248,7 @@
       "name": "Amgen Inc.",
       "score": 84.2,
       "financialPeriod": "2025-12-31",
-      "fundamentalAgeDays": 340,
+      "fundamentalAgeDays": 341,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
       "historyPeriod": "2025-12-08 to 2026-12-04",
       "components": [
@@ -281,7 +281,7 @@
       "name": "Taiwan Semiconductor Manufacturing Co. Ltd.",
       "score": 83.3,
       "financialPeriod": "2024-12-31",
-      "fundamentalAgeDays": 705,
+      "fundamentalAgeDays": 706,
       "fundamentalFreshness": "STALE_OR_UNVERIFIED",
       "historyPeriod": "2025-12-08 to 2026-12-04",
       "components": [
@@ -314,7 +314,7 @@
       "name": "Keycorp /New/",
       "score": 82.7,
       "financialPeriod": "2025-12-31",
-      "fundamentalAgeDays": 340,
+      "fundamentalAgeDays": 341,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
       "historyPeriod": "2025-12-08 to 2026-12-04",
       "components": [
@@ -344,9 +344,9 @@
     }
   ],
   "note": "Research-priority ranking only; not a validated BUY signal. Verify live data in full analysis.",
-  "completedAt": "2026-12-06T23:19:20.588Z",
-  "workflowRunId": "47715128726",
-  "sourceCommit": "d33424af7fd002020ca38aba78da0b5268838672",
-  "scanDurationSeconds": 186,
+  "completedAt": "2026-12-07T07:59:00.884Z",
+  "workflowRunId": "47775404594",
+  "sourceCommit": "d8af26d417db498dce5e6f84970f6c3c0607ff68",
+  "scanDurationSeconds": 345,
   "enrichedCount": 10
 }
