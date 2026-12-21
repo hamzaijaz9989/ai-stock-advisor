@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:00:00.050Z",
+  "generatedAt": "2026-12-21T22:34:41.965Z",
   "refreshIntervalHours": 3,
   "source": "Northstar AI scheduled live 253-stock screen",
   "fundamentalFreshnessPolicy": {
@@ -43,12 +43,45 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $340.14 (Finnhub; 12/21/2026, 2:59:39 PM). Model entry watch zone: $157.93–$168.46; base-case reference: $210.57; risk reference: $149.65. Estimated reward/risk from entry midpoint: 3.50:1; illustrative model gap: 1.62×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $342.01 (Finnhub; 12/21/2026, 9:00:00 PM). Model entry watch zone: $157.93–$168.46; base-case reference: $210.57; risk reference: $149.65. Estimated reward/risk from entry midpoint: 3.50:1; illustrative model gap: 1.62×. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
-      "ticker": "VRTX",
-      "name": "Vertex Pharmaceuticals Inc. / Ma",
-      "score": 77.8,
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "score": 81.3,
+      "financialPeriod": "2025-12-28",
+      "fundamentalAgeDays": 358,
+      "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
+      "historyPeriod": "2025-12-22 to 2026-12-18",
+      "components": [
+        {
+          "name": "Revenue growth",
+          "display": "6.0%"
+        },
+        {
+          "name": "Net profit margin",
+          "display": "28.5%"
+        },
+        {
+          "name": "Approx. FCF margin",
+          "display": "20.9%"
+        },
+        {
+          "name": "1-year price return",
+          "display": "+22.6%"
+        },
+        {
+          "name": "Maximum drawdown",
+          "display": "-11.5%"
+        }
+      ],
+      "entryReady": false,
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $254.43 (Finnhub; 12/21/2026, 9:00:00 PM). Model entry watch zone: $93.31–$99.54; base-case reference: $124.42; risk reference: $84.81. Estimated reward/risk from entry midpoint: 2.41:1; illustrative model gap: 2.04×. Historical validation remains incomplete; no profit probability is claimed."
+    },
+    {
+      "ticker": "SPG",
+      "name": "Simon Property Group Inc.",
+      "score": 77.7,
       "financialPeriod": "2025-12-31",
       "fundamentalAgeDays": 355,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
@@ -56,27 +89,27 @@
       "components": [
         {
           "name": "Revenue growth",
-          "display": "8.9%"
+          "display": "6.7%"
         },
         {
           "name": "Net profit margin",
-          "display": "32.9%"
+          "display": "84.3%"
         },
         {
           "name": "Approx. FCF margin",
-          "display": "26.6%"
+          "display": "50.3%"
         },
         {
           "name": "1-year price return",
-          "display": "+14.0%"
+          "display": "+18.8%"
         },
         {
           "name": "Maximum drawdown",
-          "display": "-15.2%"
+          "display": "-16.5%"
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified. Latest provider price: $525.22 (Finnhub; 12/21/2026, 2:59:16 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified. Latest provider price: $219.53 (Finnhub; 12/21/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "META",
@@ -109,12 +142,12 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified. Latest provider price: $732.44 (Finnhub; 12/21/2026, 2:59:39 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified. Latest provider price: $722.49 (Finnhub; 12/21/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
-      "ticker": "GILD",
-      "name": "Gilead Sciences, Inc.",
-      "score": 75.2,
+      "ticker": "ABBV",
+      "name": "AbbVie Inc.",
+      "score": 73.6,
       "financialPeriod": "2025-12-31",
       "fundamentalAgeDays": 355,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
@@ -122,32 +155,32 @@
       "components": [
         {
           "name": "Revenue growth",
-          "display": "2.4%"
+          "display": "8.6%"
         },
         {
           "name": "Net profit margin",
-          "display": "28.9%"
+          "display": "6.9%"
         },
         {
           "name": "Approx. FCF margin",
-          "display": "32.1%"
+          "display": "29.1%"
         },
         {
           "name": "1-year price return",
-          "display": "+26.1%"
+          "display": "+25.1%"
         },
         {
           "name": "Maximum drawdown",
-          "display": "-22.0%"
+          "display": "-16.4%"
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $154.86 (Finnhub; 12/21/2026, 2:59:38 PM). Model entry watch zone: $101.86–$108.66; base-case reference: $135.82; risk reference: $97.37. Estimated reward/risk from entry midpoint: 3.87:1; illustrative model gap: 1.14×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $287.33 (Finnhub; 12/21/2026, 9:00:00 PM). Model entry watch zone: $90.69–$96.73; base-case reference: $120.92; risk reference: $81.45. Estimated reward/risk from entry midpoint: 2.22:1; illustrative model gap: 2.38×. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals, Inc.",
-      "score": 73.8,
+      "ticker": "HLT",
+      "name": "Hilton Worldwide Holdings Inc.",
+      "score": 73.4,
       "financialPeriod": "2025-12-31",
       "fundamentalAgeDays": 355,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
@@ -155,32 +188,32 @@
       "components": [
         {
           "name": "Revenue growth",
-          "display": "1.0%"
+          "display": "7.7%"
         },
         {
           "name": "Net profit margin",
-          "display": "31.4%"
+          "display": "12.1%"
         },
         {
           "name": "Approx. FCF margin",
-          "display": "28.4%"
+          "display": "16.8%"
         },
         {
           "name": "1-year price return",
-          "display": "+32.1%"
+          "display": "+19.8%"
         },
         {
           "name": "Maximum drawdown",
-          "display": "-26.1%"
+          "display": "-13.6%"
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified. Latest provider price: $1,035.89 (Finnhub; 12/21/2026, 2:59:31 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $351.77 (Finnhub; 12/21/2026, 9:00:00 PM). Model entry watch zone: $112.92–$120.45; base-case reference: $150.56; risk reference: $103.18. Estimated reward/risk from entry midpoint: 2.51:1; illustrative model gap: 2.34×. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
-      "ticker": "AEP",
-      "name": "American Electric Power Co. Inc.",
-      "score": 72.2,
+      "ticker": "PGR",
+      "name": "Progressive Corp./Oh/",
+      "score": 71.1,
       "financialPeriod": "2025-12-31",
       "fundamentalAgeDays": 355,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
@@ -188,27 +221,27 @@
       "components": [
         {
           "name": "Revenue growth",
-          "display": "10.9%"
+          "display": "16.3%"
         },
         {
           "name": "Net profit margin",
-          "display": "16.9%"
+          "display": "12.9%"
         },
         {
           "name": "Approx. FCF margin",
-          "display": "16.0%"
+          "display": "19.6%"
         },
         {
           "name": "1-year price return",
-          "display": "+8.2%"
+          "display": "-0.6%"
         },
         {
           "name": "Maximum drawdown",
-          "display": "-15.2%"
+          "display": "-17.2%"
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — valuation unavailable; upcoming earnings date not verified; potential material-risk headline needs review. Latest provider price: $123.81 (Finnhub; 12/21/2026, 2:59:22 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — market/model ratio outside 0.40×–2.50× review band; price outside model watch zone; upcoming earnings date not verified. Latest provider price: $224.52 (Finnhub; 12/21/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "MSFT",
@@ -241,12 +274,12 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — market/model ratio outside 0.40×–2.50× review band; price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $462.54 (Finnhub; 12/21/2026, 2:59:39 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — market/model ratio outside 0.40×–2.50× review band; price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $458.76 (Finnhub; 12/21/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
-      "ticker": "WM",
-      "name": "Waste Management Inc.",
-      "score": 65.7,
+      "ticker": "MAR",
+      "name": "Marriott International Inc. /Md/",
+      "score": 66.4,
       "financialPeriod": "2025-12-31",
       "fundamentalAgeDays": 355,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
@@ -254,32 +287,32 @@
       "components": [
         {
           "name": "Revenue growth",
-          "display": "14.2%"
+          "display": "4.3%"
         },
         {
           "name": "Net profit margin",
-          "display": "10.7%"
+          "display": "9.9%"
         },
         {
           "name": "Approx. FCF margin",
-          "display": "11.2%"
+          "display": "10.0%"
         },
         {
           "name": "1-year price return",
-          "display": "+7.6%"
+          "display": "+28.4%"
         },
         {
           "name": "Maximum drawdown",
-          "display": "-18.1%"
+          "display": "-18.3%"
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $234.88 (Finnhub; 12/21/2026, 2:59:38 PM). Model entry watch zone: $121.06–$129.13; base-case reference: $161.42; risk reference: $117.19. Estimated reward/risk from entry midpoint: 4.59:1; illustrative model gap: 1.46×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — market/model ratio outside 0.40×–2.50× review band; price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $401.12 (Finnhub; 12/21/2026, 9:00:00 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
-      "ticker": "GOOGL",
-      "name": "Alphabet Inc.",
-      "score": 61.6,
+      "ticker": "AON",
+      "name": "Aon plc",
+      "score": 60.7,
       "financialPeriod": "2025-12-31",
       "fundamentalAgeDays": 355,
       "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
@@ -287,66 +320,33 @@
       "components": [
         {
           "name": "Revenue growth",
-          "display": "15.1%"
+          "display": "9.4%"
         },
         {
           "name": "Net profit margin",
-          "display": "32.8%"
+          "display": "21.5%"
         },
         {
           "name": "Approx. FCF margin",
-          "display": "18.2%"
+          "display": "18.7%"
         },
         {
           "name": "1-year price return",
-          "display": "-8.8%"
+          "display": "-10.0%"
         },
         {
           "name": "Maximum drawdown",
-          "display": "-34.8%"
+          "display": "-29.3%"
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — market/model ratio outside 0.40×–2.50× review band; price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $293.00 (Finnhub; 12/21/2026, 2:59:39 PM). Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
-    },
-    {
-      "ticker": "NVDA",
-      "name": "Nvidia Corp.",
-      "score": 60,
-      "financialPeriod": "2026-01-25",
-      "fundamentalAgeDays": 330,
-      "fundamentalFreshness": "CURRENT_WITHIN_18_MONTHS",
-      "historyPeriod": "2025-12-22 to 2026-12-18",
-      "components": [
-        {
-          "name": "Revenue growth",
-          "display": "65.5%"
-        },
-        {
-          "name": "Net profit margin",
-          "display": "55.6%"
-        },
-        {
-          "name": "Approx. FCF margin",
-          "display": "44.8%"
-        },
-        {
-          "name": "1-year price return",
-          "display": "-23.1%"
-        },
-        {
-          "name": "Maximum drawdown",
-          "display": "-50.2%"
-        }
-      ],
-      "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; estimated reward/risk below 2:1 or unavailable; upcoming earnings date not verified. Latest provider price: $140.91 (Finnhub; 12/21/2026, 2:59:40 PM). Model entry watch zone: $68.86–$73.45; base-case reference: $91.81; risk reference: $55.55. Estimated reward/risk from entry midpoint: 1.32:1; illustrative model gap: 1.53×. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — price outside model watch zone; upcoming earnings date not verified. Latest provider price: $319.74 (Finnhub; 12/21/2026, 9:00:00 PM). Model entry watch zone: $175.76–$187.47; base-case reference: $234.34; risk reference: $167.96. Estimated reward/risk from entry midpoint: 3.86:1; illustrative model gap: 1.36×. Historical validation remains incomplete; no profit probability is claimed."
     }
   ],
   "note": "Research-priority ranking only; not a validated BUY signal. Verify live data in full analysis.",
-  "completedAt": "2026-12-21T15:00:00.050Z",
-  "workflowRunId": "50827800201",
-  "sourceCommit": "9dd1236fb5b0536045aaae69e46d641fde80dc88",
-  "scanDurationSeconds": 176,
+  "completedAt": "2026-12-21T22:34:41.965Z",
+  "workflowRunId": "50915144095",
+  "sourceCommit": "8ee3bb49a393fe969354fcc0bdc2acbaa687c2bf",
+  "scanDurationSeconds": 138,
   "enrichedCount": 10
 }
