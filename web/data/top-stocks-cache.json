@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T00:39:36.019Z",
+  "generatedAt": "2026-12-27T07:06:11.566Z",
   "refreshIntervalHours": 3,
   "source": "Northstar AI scheduled live 253-stock screen",
   "fundamentalFreshnessPolicy": {
@@ -274,7 +274,7 @@
         }
       ],
       "entryReady": false,
-      "entryStatus": "NOT ENTRY-READY — no recent timestamped intraday quote; upcoming earnings date not verified. Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Historical validation remains incomplete; no profit probability is claimed."
+      "entryStatus": "NOT ENTRY-READY — no recent timestamped intraday quote. Entry, target and risk levels withheld until quote, valuation and risk inputs pass checks. Next provider-listed earnings: Jan 26, 2027; confirm with issuer investor relations. Historical validation remains incomplete; no profit probability is claimed."
     },
     {
       "ticker": "TSM",
@@ -344,9 +344,9 @@
     }
   ],
   "note": "Research-priority ranking only; not a validated BUY signal. Verify live data in full analysis.",
-  "completedAt": "2026-12-27T00:39:36.019Z",
-  "workflowRunId": "52032453501",
-  "sourceCommit": "95333fef6481afb4b629c4c8a9c0c514f44f5d89",
-  "scanDurationSeconds": 154,
+  "completedAt": "2026-12-27T07:06:11.566Z",
+  "workflowRunId": "52072481740",
+  "sourceCommit": "e3d89b49a056ff22feb852d5b4921d4fc30f674b",
+  "scanDurationSeconds": 157,
   "enrichedCount": 10
 }
