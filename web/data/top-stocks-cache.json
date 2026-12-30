@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T06:05:08.003Z",
+  "generatedAt": "2026-12-30T14:08:46.810Z",
   "refreshIntervalHours": 3,
   "source": "Northstar AI scheduled live 253-stock screen",
   "fundamentalFreshnessPolicy": {
@@ -344,9 +344,9 @@
     }
   ],
   "note": "Research-priority ranking only; not a validated BUY signal. Verify live data in full analysis.",
-  "completedAt": "2026-12-30T06:05:08.003Z",
-  "workflowRunId": "52691278682",
-  "sourceCommit": "4567ee090d64800ccbb8de28ee6ccf6cdd15f1b1",
-  "scanDurationSeconds": 168,
+  "completedAt": "2026-12-30T14:08:46.810Z",
+  "workflowRunId": "52766171206",
+  "sourceCommit": "dd8e704e68bdda3247e8410623ae2f7ee82999f4",
+  "scanDurationSeconds": 134,
   "enrichedCount": 10
 }
